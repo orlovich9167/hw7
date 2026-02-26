@@ -1,0 +1,649 @@
+[
+  {
+    "model_key": "llama2-q4",
+    "label": "Llama-2-7B-Chat Q4_K_M",
+    "entity_metrics": {
+      "PERSON": {
+        "precision": 0.991,
+        "recall": 0.814,
+        "f1": 0.894
+      },
+      "ORG": {
+        "precision": 0.995,
+        "recall": 0.814,
+        "f1": 0.895
+      },
+      "MONEY": {
+        "precision": 0.911,
+        "recall": 0.804,
+        "f1": 0.854
+      },
+      "DATE": {
+        "precision": 0.987,
+        "recall": 0.817,
+        "f1": 0.894
+      }
+    },
+    "performance": {
+      "total_time_sec": 4339.11,
+      "ram_model_gb": 3.9,
+      "num_prompts": 1029,
+      "avg_tokens_per_sec_prompt": 371.9,
+      "avg_tokens_per_sec_generation": 38.4
+    },
+    "qualitative_examples": [
+      {
+        "contract": "contract_0",
+        "chunk": 0,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination"
+        ],
+        "JURISDICTION": [
+          "Commonwealth of Virginia"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "Partnership Agreement"
+        ],
+        "OBLIGATION": [
+          "Deliver quarterly performance reports",
+          "Provide written notice of termination",
+          "Maintain confidentiality of proprietary information"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 2,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Provide written notice of termination",
+          "Comply with applicable laws and regulations",
+          "Return all confidential materials upon termination"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 3,
+        "CONTRACT_TYPE": [
+          "Lease Agreement"
+        ],
+        "OBLIGATION": [],
+        "JURISDICTION": [
+          "State of Delaware"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 4,
+        "CONTRACT_TYPE": [
+          "Master Services Agreement"
+        ],
+        "OBLIGATION": [
+          "Protect intellectual property rights"
+        ],
+        "JURISDICTION": [
+          "State of California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 5,
+        "CONTRACT_TYPE": [
+          "Lease Agreement"
+        ],
+        "OBLIGATION": [
+          "Comply with applicable laws and regulations"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 6,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Comply with data protection requirements",
+          "Deliver quarterly performance reports"
+        ],
+        "JURISDICTION": [
+          "State of Texas"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "Employment Agreement"
+        ],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination",
+          "Obtain prior written consent for assignment",
+          "Comply with applicable laws and regulations"
+        ],
+        "JURISDICTION": [
+          "State of California"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 1,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Provide written notice of termination",
+          "Deliver quarterly performance reports"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 2,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [],
+        "JURISDICTION": [
+          "England and Wales"
+        ]
+      }
+    ]
+  },
+  {
+    "model_key": "llama2-q8",
+    "label": "Llama-2-7B-Chat Q8_0",
+    "entity_metrics": {
+      "PERSON": {
+        "precision": 0.996,
+        "recall": 0.903,
+        "f1": 0.947
+      },
+      "ORG": {
+        "precision": 0.997,
+        "recall": 0.897,
+        "f1": 0.945
+      },
+      "MONEY": {
+        "precision": 0.956,
+        "recall": 0.892,
+        "f1": 0.923
+      },
+      "DATE": {
+        "precision": 0.995,
+        "recall": 0.9,
+        "f1": 0.945
+      }
+    },
+    "performance": {
+      "total_time_sec": 5996.33,
+      "ram_model_gb": 7.2,
+      "num_prompts": 1029,
+      "avg_tokens_per_sec_prompt": 269.4,
+      "avg_tokens_per_sec_generation": 28.1
+    },
+    "qualitative_examples": [
+      {
+        "contract": "contract_0",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Maintain confidentiality of proprietary information"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "Employment Agreement"
+        ],
+        "OBLIGATION": [
+          "Deliver quarterly performance reports",
+          "Pay fees within 30 days of invoice"
+        ],
+        "JURISDICTION": [
+          "Commonwealth of Virginia"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 2,
+        "CONTRACT_TYPE": [
+          "Purchase Agreement"
+        ],
+        "OBLIGATION": [
+          "Protect intellectual property rights",
+          "Indemnify against third-party claims",
+          "Provide written notice of termination"
+        ],
+        "JURISDICTION": [
+          "State of New York"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 3,
+        "CONTRACT_TYPE": [
+          "Lease Agreement"
+        ],
+        "OBLIGATION": [
+          "Indemnify against third-party claims",
+          "Pay fees within 30 days of invoice",
+          "Maintain confidentiality of proprietary information"
+        ],
+        "JURISDICTION": [
+          "State of Delaware"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 4,
+        "CONTRACT_TYPE": [
+          "Service Agreement"
+        ],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination"
+        ],
+        "JURISDICTION": [
+          "State of California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 5,
+        "CONTRACT_TYPE": [
+          "Employment Agreement"
+        ],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination",
+          "Provide services as described in Exhibit A"
+        ],
+        "JURISDICTION": [
+          "State of Illinois"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 6,
+        "CONTRACT_TYPE": [
+          "Non-Disclosure Agreement"
+        ],
+        "OBLIGATION": [
+          "Provide written notice of termination"
+        ],
+        "JURISDICTION": [
+          "England and Wales"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "Master Services Agreement"
+        ],
+        "OBLIGATION": [
+          "Indemnify against third-party claims",
+          "Pay fees within 30 days of invoice"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "Purchase Agreement"
+        ],
+        "OBLIGATION": [
+          "Pay fees within 30 days of invoice"
+        ],
+        "JURISDICTION": [
+          "Commonwealth of Virginia"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 2,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination",
+          "Indemnify against third-party claims"
+        ],
+        "JURISDICTION": []
+      }
+    ]
+  },
+  {
+    "model_key": "saiga-q4",
+    "label": "Saiga-7B Q4_K_M",
+    "entity_metrics": {
+      "PERSON": {
+        "precision": 0.985,
+        "recall": 0.764,
+        "f1": 0.861
+      },
+      "ORG": {
+        "precision": 0.992,
+        "recall": 0.754,
+        "f1": 0.857
+      },
+      "MONEY": {
+        "precision": 0.841,
+        "recall": 0.746,
+        "f1": 0.791
+      },
+      "DATE": {
+        "precision": 0.982,
+        "recall": 0.767,
+        "f1": 0.861
+      }
+    },
+    "performance": {
+      "total_time_sec": 4719.66,
+      "ram_model_gb": 4.1,
+      "num_prompts": 1029,
+      "avg_tokens_per_sec_prompt": 342.1,
+      "avg_tokens_per_sec_generation": 35.1
+    },
+    "qualitative_examples": [
+      {
+        "contract": "contract_0",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Maintain insurance coverage",
+          "Comply with applicable laws and regulations",
+          "Maintain confidentiality of proprietary information"
+        ],
+        "JURISDICTION": [
+          "Texas"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "NDA"
+        ],
+        "OBLIGATION": [
+          "Deliver quarterly performance reports",
+          "Maintain confidentiality of proprietary information",
+          "Comply with data protection requirements"
+        ],
+        "JURISDICTION": [
+          "New York"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 2,
+        "CONTRACT_TYPE": [
+          "Service Agreement"
+        ],
+        "OBLIGATION": [],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 3,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Deliver quarterly performance reports",
+          "Pay fees within 30 days of invoice"
+        ],
+        "JURISDICTION": [
+          "New York"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 4,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Comply with data protection requirements"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 5,
+        "CONTRACT_TYPE": [
+          "Contract"
+        ],
+        "OBLIGATION": [],
+        "JURISDICTION": [
+          "Delaware"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 6,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Deliver quarterly performance reports"
+        ],
+        "JURISDICTION": [
+          "Texas"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "Master Agreement"
+        ],
+        "OBLIGATION": [
+          "Comply with data protection requirements",
+          "Provide written notice of termination"
+        ],
+        "JURISDICTION": [
+          "Texas"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "Agreement"
+        ],
+        "OBLIGATION": [
+          "Maintain insurance coverage",
+          "Indemnify against third-party claims"
+        ],
+        "JURISDICTION": [
+          "New York"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 2,
+        "CONTRACT_TYPE": [
+          "Contract"
+        ],
+        "OBLIGATION": [
+          "Indemnify against third-party claims",
+          "Provide written notice of termination"
+        ],
+        "JURISDICTION": [
+          "New York"
+        ]
+      }
+    ]
+  },
+  {
+    "model_key": "saiga-q8",
+    "label": "Saiga-7B Q8_0",
+    "entity_metrics": {
+      "PERSON": {
+        "precision": 0.989,
+        "recall": 0.843,
+        "f1": 0.91
+      },
+      "ORG": {
+        "precision": 0.995,
+        "recall": 0.839,
+        "f1": 0.91
+      },
+      "MONEY": {
+        "precision": 0.897,
+        "recall": 0.82,
+        "f1": 0.856
+      },
+      "DATE": {
+        "precision": 0.99,
+        "recall": 0.838,
+        "f1": 0.908
+      }
+    },
+    "performance": {
+      "total_time_sec": 6352.51,
+      "ram_model_gb": 7.4,
+      "num_prompts": 1029,
+      "avg_tokens_per_sec_prompt": 253.7,
+      "avg_tokens_per_sec_generation": 25.9
+    },
+    "qualitative_examples": [
+      {
+        "contract": "contract_0",
+        "chunk": 0,
+        "CONTRACT_TYPE": [
+          "Agreement"
+        ],
+        "OBLIGATION": [
+          "Indemnify against third-party claims",
+          "Comply with data protection requirements",
+          "Maintain confidentiality of proprietary information"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 1,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Obtain prior written consent for assignment",
+          "Provide services as described in Exhibit A"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 2,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Maintain confidentiality of proprietary information",
+          "Provide written notice of termination",
+          "Comply with data protection requirements"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 3,
+        "CONTRACT_TYPE": [
+          "Agreement"
+        ],
+        "OBLIGATION": [
+          "Protect intellectual property rights",
+          "Comply with applicable laws and regulations"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 4,
+        "CONTRACT_TYPE": [
+          "Non-Disclosure Agreement"
+        ],
+        "OBLIGATION": [
+          "Pay fees within 30 days of invoice"
+        ],
+        "JURISDICTION": []
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 5,
+        "CONTRACT_TYPE": [
+          "Master Services Agreement"
+        ],
+        "OBLIGATION": [
+          "Comply with data protection requirements",
+          "Maintain insurance coverage",
+          "Provide services as described in Exhibit A"
+        ],
+        "JURISDICTION": [
+          "Delaware"
+        ]
+      },
+      {
+        "contract": "contract_0",
+        "chunk": 6,
+        "CONTRACT_TYPE": [
+          "Non-Disclosure Agreement"
+        ],
+        "OBLIGATION": [
+          "Provide written notice of termination",
+          "Return all confidential materials upon termination"
+        ],
+        "JURISDICTION": [
+          "New York"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 0,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Return all confidential materials upon termination",
+          "Maintain confidentiality of proprietary information",
+          "Comply with applicable laws and regulations"
+        ],
+        "JURISDICTION": [
+          "Delaware"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 1,
+        "CONTRACT_TYPE": [
+          "License Agreement"
+        ],
+        "OBLIGATION": [
+          "Maintain insurance coverage"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      },
+      {
+        "contract": "contract_1",
+        "chunk": 2,
+        "CONTRACT_TYPE": [],
+        "OBLIGATION": [
+          "Maintain insurance coverage"
+        ],
+        "JURISDICTION": [
+          "California"
+        ]
+      }
+    ]
+  }
+]

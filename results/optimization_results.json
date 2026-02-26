@@ -1,0 +1,103 @@
+{
+  "params": [
+    {
+      "param": "n_threads",
+      "value": 4,
+      "total_sec": 53.47
+    },
+    {
+      "param": "n_threads",
+      "value": 6,
+      "total_sec": 45.22
+    },
+    {
+      "param": "n_threads",
+      "value": 8,
+      "total_sec": 38.49
+    },
+    {
+      "param": "n_threads",
+      "value": 10,
+      "total_sec": 35.06
+    },
+    {
+      "param": "n_gpu_layers",
+      "value": 0,
+      "total_sec": 94.57
+    },
+    {
+      "param": "n_gpu_layers",
+      "value": 16,
+      "total_sec": 57.82
+    },
+    {
+      "param": "n_gpu_layers",
+      "value": 32,
+      "total_sec": 41.67
+    },
+    {
+      "param": "n_gpu_layers",
+      "value": -1,
+      "total_sec": 38.08
+    },
+    {
+      "param": "n_batch",
+      "value": 128,
+      "total_sec": 58.9
+    },
+    {
+      "param": "n_batch",
+      "value": 256,
+      "total_sec": 52.5
+    },
+    {
+      "param": "n_batch",
+      "value": 512,
+      "total_sec": 48.02
+    },
+    {
+      "param": "n_batch",
+      "value": 1024,
+      "total_sec": 48.13
+    }
+  ],
+  "context": [
+    {
+      "param": "prompt_style",
+      "value": "zero-shot",
+      "total_sec": 41.99
+    },
+    {
+      "param": "prompt_style",
+      "value": "few-shot",
+      "total_sec": 48.66
+    },
+    {
+      "param": "chunk_size",
+      "value": 1000,
+      "total_sec": 31.77
+    },
+    {
+      "param": "chunk_size",
+      "value": 1500,
+      "total_sec": 41.53
+    },
+    {
+      "param": "chunk_size",
+      "value": 2000,
+      "total_sec": 55.2
+    }
+  ],
+  "batching": [
+    {
+      "param": "batching",
+      "value": "single_load",
+      "total_sec": 40.72
+    },
+    {
+      "param": "batching",
+      "value": "reload_per_prompt",
+      "total_sec": 74.1
+    }
+  ]
+}
